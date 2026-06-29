@@ -1,0 +1,50 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CrackTheCampus — Crack Every Campus Placement with Confidence">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e1b4b" />
+      <stop offset="0.5" stop-color="#3730a3" />
+      <stop offset="1" stop-color="#5b21b6" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#818cf8" />
+      <stop offset="0.5" stop-color="#a78bfa" />
+      <stop offset="1" stop-color="#34d399" />
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+  <circle cx="1050" cy="120" r="220" fill="#8b5cf6" opacity="0.25" />
+  <circle cx="180" cy="560" r="200" fill="#10b981" opacity="0.18" />
+
+  <!-- Logo mark -->
+  <g transform="translate(96,96)">
+    <rect width="72" height="72" rx="18" fill="url(#accent)" />
+    <path d="M22 30 L36 23 L50 30 L36 37 Z" fill="#1e1b4b" />
+    <rect x="29" y="34" width="14" height="9" rx="2" fill="#1e1b4b" />
+    <text x="92" y="48" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">CrackTheCampus</text>
+  </g>
+
+  <text x="96" y="320" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="74" font-weight="800" fill="#ffffff">Crack Your Dream</text>
+  <text x="96" y="408" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="74" font-weight="800" fill="url(#accent)">Placement with Confidence</text>
+
+  <text x="96" y="478" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="30" font-weight="500" fill="#c7d2fe">Coding · Aptitude · Mock Interviews · Company-wise Prep</text>
+
+  <!-- Stat chips -->
+  <g font-family="'Plus Jakarta Sans', Arial, sans-serif" fill="#ffffff">
+    <rect x="96" y="520" width="220" height="64" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.15)" />
+    <text x="120" y="552" font-size="28" font-weight="800">50K+</text>
+    <text x="120" y="574" font-size="16" fill="#a5b4fc">Students</text>
+
+    <rect x="336" y="520" width="220" height="64" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.15)" />
+    <text x="360" y="552" font-size="28" font-weight="800">95%</text>
+    <text x="360" y="574" font-size="16" fill="#a5b4fc">Placement Rate</text>
+
+    <rect x="576" y="520" width="240" height="64" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.15)" />
+    <text x="600" y="552" font-size="28" font-weight="800">500+</text>
+    <text x="600" y="574" font-size="16" fill="#a5b4fc">Hiring Partners</text>
+  </g>
+</svg>
